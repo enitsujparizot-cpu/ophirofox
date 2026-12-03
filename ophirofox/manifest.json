@@ -23,6 +23,7 @@
   "optional_permissions": [
       "webNavigation"
     , "https://2160010m-cas.esidoc.fr/*"
+    , "https://nouveau-europresse-com.accesdistant.sorbonne-universite.fr/access/ip/default.aspx?un=UPMCT_1"
     , "https://nouveau-europresse-com.essec.idm.oclc.org/*"
     , "https://nouveau-europresse-com.ezproxy.univ-catholille.fr/*"
     , "https://nouveau-europresse-com.ezproxy.upf.pf/*"
